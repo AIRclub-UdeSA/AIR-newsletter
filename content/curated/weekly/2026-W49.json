@@ -1,0 +1,71 @@
+{
+  "week": "2026-W49",
+  "collectedAt": "2026-12-01T02:49:08.224Z",
+  "windowStart": "2026-11-30T00:00:00.000Z",
+  "windowEnd": "2026-12-07T00:00:00.000Z",
+  "articles": [
+    {
+      "title": "MassRobotics Opens Applications for Spring 2027 Physical AI Fellowship with AWS and NVIDIA",
+      "url": "http://www.RoboticsTomorrow.com/news/2026/11/30/massrobotics-opens-applications-for-spring-2027-physical-ai-fellowship-with-aws-and-nvidia/27449",
+      "summary": "Fellowship alumni have turned breakthrough research into market-ready products, raising over $500M in new funding and deploying robots across hospitals, factories, farms and retail floors.",
+      "source": "RoboticsTomorrow",
+      "category": "industry",
+      "publishedAt": "2026-11-30T18:33:40.000Z",
+      "score": 38,
+      "selectionReason": "fecha o inscripción accionable, valor técnico para aprender"
+    },
+    {
+      "title": "Announcement of the upcoming meeting on 7 December",
+      "url": "https://discourse.openrobotics.org/t/announcement-of-the-upcoming-meeting-on-7-december/60424",
+      "summary": "Dear all, we have an exciting agenda for this meeting: RAI: Agent-based AI Framework for ROS 2 (20 min) https://github.com/RobotecAI/rai Adam Dabrowski (Robotec AI) Graph-as-Policy (20 min) https://graph-robots.github.io/gap/ Andrew Lee (Research Intern at...",
+      "source": "Open Robotics Discourse",
+      "category": "tooling",
+      "publishedAt": "2026-11-30T15:10:23.000Z",
+      "score": 30,
+      "selectionReason": "idea técnica construible, valor técnico para aprender"
+    },
+    {
+      "title": "WALL-API-1.0 Powers Hands-On Robotics Development as X Square Robot Wraps Up Shenzhen Hackathon",
+      "url": "http://www.RoboticsTomorrow.com/news/2026/11/30/wall-api-10-powers-hands-on-robotics-development-as-x-square-robot-wraps-up-shenzhen-hackathon/27446",
+      "summary": "Through its global hackathons, API access and academic partnerships, the company aims to help more developers build on shared foundation model capabilities, test ideas on physical robots, and explore applications grounded in real-world needs.",
+      "source": "RoboticsTomorrow",
+      "category": "industry",
+      "publishedAt": "2026-11-30T12:56:44.000Z",
+      "score": 30,
+      "selectionReason": "idea técnica construible, valor técnico para aprender"
+    },
+    {
+      "title": "Why do some robots feel creepy? We deliberately built one to find out",
+      "url": "https://robohub.org/why-do-some-robots-feel-creepy-we-deliberately-built-one-to-find-out/",
+      "summary": "A robot called Spike: creepy and unsettling or cool and cute? Jessica Turner, CC BY-NC-SA By Jessica Turner, University of Waikato; Jemma König, University of Waikato, and Nicholas Vanderschantz, University of Waikato Robots no longer exist only in popular...",
+      "source": "Robohub",
+      "category": "research",
+      "publishedAt": "2026-11-30T09:34:17.000Z",
+      "imageUrl": "https://robohub.org/wp-content/uploads/2026/11/file-20260916-50-tgzo7s.png-1024x654.jpg",
+      "score": 28,
+      "selectionReason": "encaja con equipos estudiantiles"
+    },
+    {
+      "title": "Flexible, nature-inspired robot may someday inspect spacecraft or explore places robots cannot reach",
+      "url": "https://techxplore.com/news/2026-11-flexible-nature-robot-spacecraft-explore.html",
+      "summary": "Picture a spacecraft circling a jagged asteroid rich in ice, minerals or clues to how the solar system formed. The terrain below is too rough for a rover. So, the spacecraft releases a swarm of small, star-shaped robots.",
+      "source": "Tech Xplore Robotics",
+      "category": "research",
+      "imageUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/starfish-in-space.jpg",
+      "publishedAt": "2026-12-01T00:40:04.000Z",
+      "score": 22,
+      "selectionReason": "idea técnica construible"
+    },
+    {
+      "title": "Rethinking drone deliveries with neighborhoods in mind",
+      "url": "https://techxplore.com/news/2026-11-rethinking-drone-deliveries-neighborhoods-mind.html",
+      "summary": "Getting packages delivered to your doorstep faster shouldn't mean crowding the skies above your neighborhood with delivery drones.",
+      "source": "Tech Xplore Robotics",
+      "category": "research",
+      "imageUrl": "https://scx1.b-cdn.net/csz/news/tmb/2026/sharan-srinivas-stands.jpg",
+      "publishedAt": "2026-11-30T16:20:04.000Z",
+      "score": 22,
+      "selectionReason": "idea técnica construible"
+    }
+  ]
+}
