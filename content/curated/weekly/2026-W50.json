@@ -1,0 +1,71 @@
+{
+  "week": "2026-W50",
+  "collectedAt": "2026-12-08T02:24:39.723Z",
+  "windowStart": "2026-12-07T00:00:00.000Z",
+  "windowEnd": "2026-12-14T00:00:00.000Z",
+  "articles": [
+    {
+      "title": "Spirit AI Launches Spirit v1.8 to Make Every Hour of Robot Training Data Count",
+      "url": "http://www.RoboticsTomorrow.com/news/2026/12/07/spirit-ai-launches-spirit-v18-to-make-every-hour-of-robot-training-data-count/27484",
+      "summary": "The model focuses on improving how efficiently robots learn from data, addressing a key practical challenge: growing training datasets do not always lead to proportional gains in robotic capabilities.",
+      "source": "RoboticsTomorrow",
+      "category": "industry",
+      "publishedAt": "2026-12-07T13:05:12.000Z",
+      "score": 42,
+      "selectionReason": "noticia de competencia, valor técnico para aprender"
+    },
+    {
+      "title": "Tensor begins production of Nvidia-powered autonomous car at VinFast factory",
+      "url": "https://roboticsandautomationnews.com/2026/12/07/tensor-begins-production-of-nvidia-powered-autonomous-car-at-vinfast-factory/108249/",
+      "summary": "Tensor begins production of its Nvidia-powered Level 4 Robocar at VinFast’s Vietnam factory, with initial customer deliveries planned for early 2027.",
+      "source": "Robotics & Automation News",
+      "category": "industry",
+      "publishedAt": "2026-12-07T19:53:45.000Z",
+      "imageUrl": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/tensor-robocar-1.jpg",
+      "score": 22,
+      "selectionReason": "idea técnica construible"
+    },
+    {
+      "title": "Wing and DoorDash to expand drone delivery to 50 sites across 10 US cities",
+      "url": "https://roboticsandautomationnews.com/2026/12/07/wing-and-doordash-to-expand-drone-delivery-to-50-sites-across-10-us-cities/108243/",
+      "summary": "Wing and DoorDash plan to expand drone delivery to 50 sites across 10 US metropolitan areas in 2027, adding seven new markets to their existing network.",
+      "source": "Robotics & Automation News",
+      "category": "industry",
+      "publishedAt": "2026-12-07T19:38:05.000Z",
+      "imageUrl": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/wing-doordash-expansion-1.png",
+      "score": 22,
+      "selectionReason": "idea técnica construible"
+    },
+    {
+      "title": "Tensor Robocar Reaches Start of Production (SOP) at VinFast Factory",
+      "url": "http://www.RoboticsTomorrow.com/news/2026/12/07/tensor-robocar-reaches-start-of-production-sop-at-vinfast-factory/27483",
+      "summary": "With Start of Production, Tensor's first physical AI product, a Level 4 autonomous vehicle powered by NVIDIA Hyperion and built for both robotaxi fleets and private owners, has rolled off the line.",
+      "source": "RoboticsTomorrow",
+      "category": "industry",
+      "publishedAt": "2026-12-07T12:58:53.000Z",
+      "score": 22,
+      "selectionReason": "idea técnica construible"
+    },
+    {
+      "title": "Autonomous delivery platforms unlock new logistics opportunities",
+      "url": "https://roboticsandautomationnews.com/2026/12/07/autonomous-delivery-platforms-unlock-new-logistics-opportunities/108223/",
+      "summary": "IDTechEx forecasts a $41.5 billion autonomous last-mile delivery equipment market by 2046 as robots, vehicles and drones find distinct commercial roles.",
+      "source": "Robotics & Automation News",
+      "category": "industry",
+      "publishedAt": "2026-12-07T18:59:52.000Z",
+      "imageUrl": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/IDTechEx-Autonomous-delivery-platforms-1.png",
+      "score": 18,
+      "selectionReason": "idea técnica construible"
+    },
+    {
+      "title": "MultiModal UW Dataset and ROS2 Synchronization",
+      "url": "https://discourse.openrobotics.org/t/multimodal-uw-dataset-and-ros2-synchronization/60672",
+      "summary": "Hi Marinetronics fellows! I’m building a multi-sensor payload (in a BlueRobotics enclosure with Dome Port) Pressure sensor 9 DOFs MEMS IMU RGB Camera Forward Looking (Imaging) Sonar: Oculus M3000d (1.2MHz / 3.0MHz) The objective is to collect a multi-sensor...",
+      "source": "Open Robotics Discourse",
+      "category": "tooling",
+      "publishedAt": "2026-12-07T16:37:43.000Z",
+      "score": 18,
+      "selectionReason": "valor técnico para aprender"
+    }
+  ]
+}
